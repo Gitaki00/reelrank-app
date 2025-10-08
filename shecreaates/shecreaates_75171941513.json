@@ -1,0 +1,94 @@
+{
+    "instaloader": {
+        "node_type": "Profile",
+        "version": "4.14.2"
+    },
+    "node": {
+        "ai_agent_owner_username": null,
+        "ai_agent_type": null,
+        "bio_links": [],
+        "biography": "\u0928\u092e\u0903 \u092a\u093e\u0930\u094d\u0935\u0924\u0940 \u092a\u0924\u092f\u0947\ud83d\udd31 \nBeauty\u2022Lifestyle\u2022Model\u2022Actor\ndm for paid collaborations..\ud83d\udccdDelhi",
+        "biography_with_entities": {
+            "entities": [],
+            "raw_text": "\u0928\u092e\u0903 \u092a\u093e\u0930\u094d\u0935\u0924\u0940 \u092a\u0924\u092f\u0947\ud83d\udd31 \nBeauty\u2022Lifestyle\u2022Model\u2022Actor\ndm for paid collaborations..\ud83d\udccdDelhi"
+        },
+        "blocked_by_viewer": false,
+        "business_address_json": "{\"city_name\": null, \"city_id\": null, \"latitude\": null, \"longitude\": null, \"street_address\": null, \"zip_code\": null}",
+        "business_category_name": null,
+        "business_contact_method": "UNKNOWN",
+        "business_email": null,
+        "business_phone_number": null,
+        "category_enum": null,
+        "category_name": "Digital creator",
+        "country_block": false,
+        "edge_follow": {
+            "count": 331
+        },
+        "edge_followed_by": {
+            "count": 2374
+        },
+        "edge_mutual_followed_by": {
+            "count": 0,
+            "edges": []
+        },
+        "edge_related_profiles": {
+            "edges": []
+        },
+        "eimu_id": "17843078490509514",
+        "external_url": null,
+        "external_url_linkshimmed": null,
+        "fb_profile_biolink": null,
+        "fbid": "17841475285396492",
+        "followed_by_viewer": false,
+        "follows_viewer": false,
+        "full_name": "Vanshikaa | Content Creator",
+        "group_metadata": null,
+        "guardian_id": null,
+        "has_ar_effects": false,
+        "has_blocked_viewer": false,
+        "has_channel": false,
+        "has_clips": true,
+        "has_guides": false,
+        "has_onboarded_to_text_post_app": true,
+        "has_requested_viewer": false,
+        "hide_like_and_view_counts": false,
+        "highlight_reel_count": 5,
+        "id": "75171941513",
+        "iphone_struct": {
+            "highlights_tray_type": "DEFAULT",
+            "id": "75171941513",
+            "pk": 75171941513,
+            "profile_pic_url": "https://instagram.fccj5-1.fna.fbcdn.net/v/t51.2885-19/532947662_17854225794509514_6613430529988099843_n.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fccj5-1.fna.fbcdn.net&_nc_cat=106&_nc_oc=Q6cZ2QGiZhrXrCXY348APgbS7DfGNS0GpuU3h641sQeF5H0NWidnGzyjmM4aWvcBusdmUnU&_nc_ohc=9zYVfgR2WcoQ7kNvwGPXM3w&_nc_gid=C5tnzTTspyt-o1Hpq3swLg&edm=AEF8tYYBAAAA&ccb=7-5&oh=00_AfU54OoCE6Yr4-EWPpm0_2uGFUCrTcK2aRhb9mv030wxRg&oe=68AD35EF&_nc_sid=1e20d2",
+            "show_ig_app_switcher_badge": true,
+            "strong_id__": "75171941513",
+            "username": "shecreaates"
+        },
+        "is_business_account": false,
+        "is_embeds_disabled": false,
+        "is_guardian_of_viewer": false,
+        "is_joined_recently": false,
+        "is_private": false,
+        "is_professional_account": true,
+        "is_regulated_c18": false,
+        "is_supervised_by_viewer": false,
+        "is_supervised_user": false,
+        "is_supervision_enabled": false,
+        "is_verified": false,
+        "is_verified_by_mv4b": false,
+        "overall_category_name": null,
+        "pinned_channels_list_count": 0,
+        "profile_pic_url": "https://instagram.fmaa14-1.fna.fbcdn.net/v/t51.2885-19/532947662_17854225794509514_6613430529988099843_n.jpg?stp=dst-jpg_e0_s150x150_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fmaa14-1.fna.fbcdn.net&_nc_cat=106&_nc_oc=Q6cZ2QGFZmaSKDJrm8Cq3q_1h88m03u75HboTrXQxHd0__8a7hiXC9bLQkvcptqP4wTkt84&_nc_ohc=9zYVfgR2WcoQ7kNvwF3kxLv&_nc_gid=1ZRFCC_N3bS1r48V_bTx6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfWwCfwx6i9M1l7Ok_ow8f8zmOt5qGKUcPH1hA8dxXXcMg&oe=68AD35EF&_nc_sid=8b3546",
+        "profile_pic_url_hd": "https://instagram.fmaa14-1.fna.fbcdn.net/v/t51.2885-19/532947662_17854225794509514_6613430529988099843_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMyIn0&_nc_ht=instagram.fmaa14-1.fna.fbcdn.net&_nc_cat=106&_nc_oc=Q6cZ2QGFZmaSKDJrm8Cq3q_1h88m03u75HboTrXQxHd0__8a7hiXC9bLQkvcptqP4wTkt84&_nc_ohc=9zYVfgR2WcoQ7kNvwF3kxLv&_nc_gid=1ZRFCC_N3bS1r48V_bTx6g&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfXPv7vYKQwgTo4SzkqwuL50G72NGQwx-x6x1rw3ahrKXQ&oe=68AD35EF&_nc_sid=8b3546",
+        "pronouns": [],
+        "remove_message_entrypoint": false,
+        "requested_by_viewer": false,
+        "restricted_by_viewer": null,
+        "should_show_category": true,
+        "should_show_public_contacts": true,
+        "show_account_transparency_details": true,
+        "show_text_post_app_badge": true,
+        "transparency_label": null,
+        "transparency_product": null,
+        "username": "shecreaates"
+    }
+}
